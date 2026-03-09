@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart World Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>🌍 Smart World Clock</h1>
+
+        <div class="controls">
+
+            Display Mode
+            <select id="mode">
+                <option value="both">Both</option>
+                <option value="digital">Digital</option>
+                <option value="analog">Analog</option>
+            </select>
+
+            <button onclick="toggleTheme()">🌙 Theme</button>
+
+        </div>
+
+        <input id="cityInput" placeholder="Type city...">
+        <div id="suggestions" class="suggestions"></div>
+
+    </header>
+
+    <div class="grid" id="clockGrid"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

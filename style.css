@@ -1,0 +1,99 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.dark {
+    background: #1e1e2f;
+}
+
+header {
+    padding: 20px;
+}
+
+.controls {
+    margin: 10px;
+}
+
+input,
+select,
+button {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    margin: 5px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    color: black;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.city {
+    font-weight: bold;
+    font-size: 18px;
+    color: #667eea;
+}
+
+.time {
+    font-size: 26px;
+    margin-top: 5px;
+}
+
+.date {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 8px;
+}
+
+canvas {
+    display: block;
+    margin: auto;
+}
+
+.remove {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+    color: red;
+    font-weight: bold;
+}
+
+.suggestions {
+    background: white;
+    color: black;
+    width: 220px;
+    margin: auto;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.suggestions div {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.suggestions div:hover {
+    background: #eee;
+}
